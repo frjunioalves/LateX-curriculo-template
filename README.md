@@ -29,27 +29,6 @@ Não precisa instalar nada no seu computador:
 3. Preencha seus dados no bloco `DADOS PESSOAIS` e edite as seções com suas experiências.
 4. Recompile (`Ctrl + S`) e clique em **Download PDF**.
 
-### Opção 2: Compilar localmente
-
-Se preferir compilar na sua máquina, instale uma distribuição LaTeX (**TeX Live** no Linux/macOS ou **MiKTeX** no Windows).
-
-No Ubuntu/Debian, por exemplo:
-
-```bash
-sudo apt update
-sudo apt install texlive-latex-base texlive-latex-extra texlive-lang-portuguese
-```
-
-Depois, compile o arquivo:
-
-```bash
-pdflatex curriculo_template.tex
-```
-
-O PDF será gerado como `curriculo_template.pdf` no mesmo diretório.
-
----
-
 ## Estrutura do Template
 
 O arquivo [`curriculo_template.tex`](./curriculo_template.tex) já vem comentado com dicas de preenchimento e exemplos prontos:
